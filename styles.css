@@ -36,6 +36,9 @@ header {
   max-width: 1400px;
   z-index: 1;
 }
+.hp-field {
+  display: none;
+}
 nav {
   position: sticky;
   top: 0;
